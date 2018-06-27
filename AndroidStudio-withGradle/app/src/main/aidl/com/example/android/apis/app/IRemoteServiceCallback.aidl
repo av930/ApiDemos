@@ -20,7 +20,7 @@ package com.example.android.apis.app;
  * Example of a callback interface used by IRemoteService to send
  * synchronous notifications back to its clients.  Note that this is a
  * one-way interface so the server does not block waiting for the client.
- */ //KJK_TALK Oneway´Â server°¡ ÇØ´ç method¸¦ non blocking callÀ» ÇÏ´Â°ÍÀ» ¸»ÇÑ´Ù.
+ */ //KJK_TALK OnewayëŠ” serverê°€ í•´ë‹¹ methodë¥¼ non blocking callì„ í•˜ëŠ”ê²ƒì„ ë§í•œë‹¤.
 oneway interface IRemoteServiceCallback {
     /**
      * Called when the service has a new value for you.
